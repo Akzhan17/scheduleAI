@@ -327,6 +327,17 @@ uvicorn main:app --host 0.0.0.0 --port $PORT
 
 7. Deploy and copy the generated Railway public URL.
 
+### Railway with Dockerfile
+
+If you prefer Docker deployment on Railway, the backend already includes:
+
+```text
+backend/Dockerfile
+backend/.dockerignore
+```
+
+In that case, point Railway to the `backend` folder and let it build from the included Dockerfile.
+
 ## InfinityFree Frontend Deploy
 
 1. Open `frontend/src/api/client.js` or set `VITE_API_URL` before build.
